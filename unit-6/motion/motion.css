@@ -1,0 +1,120 @@
+nav a {
+    transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: #fff;
+    background-color: #007bff;
+    border-color: #007bff;
+    transform: translateY(-2px);
+}
+
+.nav-cta {
+    transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-cta:hover,
+.nav-cta:focus-visible {
+    color: #fff;
+    background-color: #dc3545;
+    border-color: #dc3545;
+    transform: translateY(-2px);
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-ghost {
+    transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+    color: #fff;
+    background-color: #007bff;
+    border-color: #007bff;
+    transform: translateY(-2px);
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus-visible {
+    color: #fff;
+    background-color: red;
+    border-color: red;
+    transform: translateY(-2px);
+}
+
+.btn-ghost:hover,
+.btn-ghost:focus-visible {
+    color: #fff;
+    background-color: #007bff;
+    border-color: #007bff;
+    transform: translateY(-2px);
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-link {
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.card-link:hover,
+.card-link:focus-visible {
+    color: #007bff;
+    text-decoration: underline;
+}
+
+/* The .status-badge element in the dashboard header indicates that all systems are operational. It needs a keyframe animation that draws attention to it in a way that communicates active status, not decorative flair. A subtle, continuous pulse is appropriate. A spinning badge or a flashing effect is not.
+
+Write a @keyframes rule and apply it to .status-badge. Your animation must:
+
+Use only compositor-friendly properties (transform or opacity, or both).
+Loop indefinitely using animation-iteration-count: infinite.
+Use animation-direction: alternate so the loop reverses smoothly without snapping.
+Use an easing that makes the pulse feel organic rather than mechanical. ease-in-out is a reasonable starting point. */
+
+@keyframes status-pulse {
+    from {
+        opacity: 0.7;
+        transform: scale(1);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+}
+
+.status-badge {
+    animation: status-pulse 2s ease-in-out infinite alternate;
+
+    
+}
+
+/* Add a prefers-reduced-motion block that guards everything you wrote in steps 2 and 3. You have two equally valid approaches: write all your motion inside a @media (prefers-reduced-motion: no-preference) block so it only applies when the user has not opted out, or write the motion normally and override it inside a @media (prefers-reduced-motion: reduce) block. Pick one and use it consistently throughout motion.css.
+
+For the .status-badge animation specifically, do not simply remove the animation and leave nothing behind. The badge communicates live status. Provide a reduced alternative that still conveys active state without the continuous motion: a slower opacity fade, a one-time entrance, or a static visual treatment that reads as intentional rather than broken.
+
+When you are done, test your implementation. In Chrome DevTools, open the Rendering panel (three-dot menu in the Console → More tools → Rendering) and check the "Emulate CSS media feature prefers-reduced-motion" option to simulate the reduce preference without changing your OS setting. Verify that all transitions and your keyframe animation are affected as expected. */
+
+@media (prefers-reduced-motion: reduce) {
+    .status-badge {
+        animation: none;
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* In motion.css, write transitions for the page's interactive elements. Every transition must name its properties explicitly. Do not use transition: all anywhere in this file.
+
+At minimum, transitions must cover these three groups:
+
+Navigation links: The nav a and .nav-cta elements should respond visually to :hover and :focus-visible. What changes (color, background, border, transform) is your design decision. Choose an easing curve that fits the feel of each element: a bare link behaves differently from a CTA button.
+Buttons: The three .btn variants (.btn-primary, .btn-secondary, .btn-ghost) each have their own visual weight. Their hover and focus transitions should reflect that weight: a primary button can afford a more dramatic change than a ghost button.
+Cards: The .card elements should respond to hover with a subtle lift or emphasis. The .card-link inside each card should also transition independently. Think about which properties communicate interactivity without overpowering the card's content. */

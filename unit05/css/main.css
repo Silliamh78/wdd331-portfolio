@@ -1,0 +1,64 @@
+/* Step 1: Page layout
+   - Style body and .page-header with comfortable outer padding.
+   - Stack cards in a single column (.card-list): no grid, no side-by-side rows.
+   - The finished page must scroll well past the viewport; 40 stacked cards
+     with spacing should get you there. */
+
+/* Step 2: Card component
+   - Style .card, .card-number, .card-title, .card-body.
+   - Give each card generous padding and margin (or gap on .card-list) so the
+     list feels readable and the scroll distance is obvious in your video. */
+
+/* Step 3: After the page scrolls smoothly and cards look right, add to .card:
+     content-visibility: auto;
+     contain-intrinsic-size: auto 180px;
+   Enable Paint Flashing in DevTools and compare before/after.
+   Try removing contain-intrinsic-size to see the scrollbar jump. */
+body {
+    padding: 20px;
+}
+
+.page-header {
+    padding: 20px;
+}
+.card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.card {
+    padding: 1.5rem;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    content-visibility: auto;
+    contain-intrinsic-size: auto 200px;
+}
+
+.card-number {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #666; /* muted gray */
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-body {
+    line-height: 1.5;
+    margin: 0;
+}
+  
+
+/* When you record your teaching video, make sure your teammates come away understanding these concepts: */
+
+/* Why the rendering pipeline processes off-screen content by default and where that cost shows up on long pages
+   What content-visibility: auto skips, and that off-screen elements remain in the accessibility tree
+   How contain-intrinsic-size prevents scrollbar jump when layout is skipped
+   What the contain property does and why it is the mechanism behind content-visibility
+   When you would reach for content-visibility: auto and when you would not
+   Your portfolio demo: paint flashing in DevTools before and after you add content-visibility and contain-intrinsic-size
+   Start with Paint Flashing enabled and scroll your long card list before the performance properties are applied, then add them and scroll again so teammates can see which regions stop repainting. */
