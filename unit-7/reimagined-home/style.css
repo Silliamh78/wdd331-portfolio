@@ -1,0 +1,25 @@
+header{
+    background-color: blue;
+    a{color: #f8f8f8;
+    position: absolute;}
+    .Give {top: 10px;   /* distance from top of container */
+    right: 280px;  /* distance from left of container */}
+    .AZ {top: 10px; right: 200px;}
+    .Directories {top: 10px; right: 120px;}
+    .myBYUI {top: 10px; right:50px;}
+    icon{
+        position: absolute;
+        top: 10px;
+        right: 10px;
+    }
+}
+menu{
+    background-color: white;
+    a{font-size: 20px;}
+    .about {color: black; position: absolute; top: 120px; left: 50px;}
+    .academics {color: black; position: absolute; top:120px; left: 120px;}
+    .admissions {color: black; position: absolute; top: 120px; left: 200px;}
+    .student-life {color: black; position: absolute; top: 120px; left:280px;}
+    .costs-aid {color: black; position: absolute; top: 120px; left: 360px;}
+    .apply {color:white; background-color: blue; position: absolute; top: 120px; right:200px;}
+    .request-more-info {color: blue; position: absolute; top: 120px; right: 80px;}}
