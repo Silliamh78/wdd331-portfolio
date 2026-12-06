@@ -7,7 +7,16 @@
     <link rel="stylesheet" href="motion.css">
 </head>
 <body>
-
+<!-- <svg xmlns="http://www.w3.org/2000/svg" style="display: none;" aria-hidden="true">
+    <symbol id="grid-2x2-plus" viewBox="0 0 24 24">
+        <path d="M12 3v17a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1H3"/>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="M16 19h6"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+        <path d="M19 22v-6"/></symbol>
+</svg> -->
     <header class="site-header">
         <span class="site-name">portfolio</span>
         <nav>
@@ -38,10 +47,16 @@
         </section>
 
         <section class="card-grid">
-
+            <svg width="24" height="24" aria-hidden="true">
+                <use href="#grid-2x2-plus"/>
+            </svg>
+            <svg width="32" height="32" aria-hidden="true">
+                <use href="#icon-check"/>
+            </svg>
             <article class="card" style="--index:0">
                 <div class="card-header">
                     <h2>Design Tokens</h2>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-paintbrush preview-icon"><path d="m14.622 17.897-10.68-2.913"/><path d="M18.376 2.622a1 1 0 1 1 3.002 3.002L17.36 9.643a.5.5 0 0 0 0 .707l.944.944a2.41 2.41 0 0 1 0 3.408l-.944.944a.5.5 0 0 1-.707 0L8.354 7.348a.5.5 0 0 1 0-.707l.944-.944a2.41 2.41 0 0 1 3.408 0l.944.944a.5.5 0 0 0 .707 0z"/><path d="M9 8c-1.804 2.71-3.97 3.46-6.583 3.948a.507.507 0 0 0-.302.819l7.32 8.883a1 1 0 0 0 1.185.204C12.735 20.405 16 16.792 16 15"/></svg>
                     <span class="card-tag">Complete</span>
                 </div>
                 <p>Color, spacing, and type tokens organized into a token-first architecture with dark mode support.</p>
@@ -51,6 +66,7 @@
             <article class="card" style="--index:1">
                 <div class="card-header">
                     <h2>Grid Layouts</h2>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-grid-2x2-plus preview-icon"><path d="M12 3v17a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1H3"/><path d="M16 19h6"/><path d="M19 22v-6"/></svg>
                     <span class="card-tag">Complete</span>
                 </div>
                 <p>Editorial layout with named grid areas and a responsive auto-fit card grid that adapts without breakpoints.</p>
@@ -60,6 +76,7 @@
             <article class="card" style="--index:2">
                 <div class="card-header">
                     <h2>Type Scale</h2>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-quote preview-icon"><path d="M17 5H3"/><path d="M21 12H8"/><path d="M21 19H8"/><path d="M3 12v7"/></svg>
                     <span class="card-tag">Complete</span>
                 </div>
                 <p>Fluid typography using clamp() and a modular scale with web fonts loaded for performance.</p>
@@ -69,6 +86,7 @@
             <article class="card" style="--index:3">
                 <div class="card-header">
                     <h2>Motion</h2>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-quote preview-icon"><path d="M17 5H3"/><path d="M21 12H8"/><path d="M21 19H8"/><path d="M3 12v7"/></svg>
                     <span class="card-tag card-tag--active">In Progress</span>
                 </div>
                 <p>Transitions, keyframe animations, and reduced-motion support applied across the portfolio.</p>
@@ -78,6 +96,7 @@
             <article class="card" style="--index:4">
                 <div class="card-header">
                     <h2>SVG Icons</h2>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check preview-icon"><path d="M20 6 9 17l-5-5"/></svg>
                     <span class="card-tag card-tag--pending">Up Next</span>
                 </div>
                 <p>Accessible SVG sprite system using symbol and use with currentColor theming.</p>
@@ -87,19 +106,11 @@
             <article class="card" style="--index:5">
                 <div class="card-header">
                     <h2>Portfolio</h2>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-kanban preview-icon"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2"/><path d="M8 10v4"/><path d="M12 10v2"/><path d="M16 10v6"/></svg>
                     <span class="card-tag card-tag--pending">Up Next</span>
                 </div>
                 <p>Capstone project showcasing the full toolkit built throughout this course.</p>
                 <a href="#" class="card-link">View work &rarr;</a>
-            </article>
-
-              <article class="card" style="--index:6">
-                <div class="card-header">
-                    <h2>Portfolio</h2>
-                    <span class="card-tag card-tag--pending">Up Next</span>
-                </div>
-                <p>Capstone project showcasing the full toolkit built throughout this course.</p>
-                <a href="unit-7/reimagined-home/index.html" class="card-link">View work &rarr;</a>
             </article>
 
         </section>
