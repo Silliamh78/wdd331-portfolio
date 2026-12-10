@@ -1,5 +1,5 @@
 header{
-    background-color: blue;
+    background-color: #006EB7;
     a{color: #f8f8f8;
     position: absolute;}
     .Give {top: 10px;   /* distance from top of container */
@@ -17,9 +17,25 @@ menu{
     background-color: white;
     a{font-size: 20px;}
     .about {color: black; position: absolute; top: 120px; left: 50px;}
-    .academics {color: black; position: absolute; top:120px; left: 120px;}
-    .admissions {color: black; position: absolute; top: 120px; left: 200px;}
-    .student-life {color: black; position: absolute; top: 120px; left:280px;}
-    .costs-aid {color: black; position: absolute; top: 120px; left: 360px;}
-    .apply {color:white; background-color: blue; position: absolute; top: 120px; right:200px;}
-    .request-more-info {color: blue; position: absolute; top: 120px; right: 80px;}}
+    .academics {color: black; position: absolute; top:120px; left: 110px;}
+    .admissions {color: black; position: absolute; top: 120px; left: 210px;}
+    .student-life {color: black; position: absolute; top: 120px; left:320px;}
+    .costs-aid {color: black; position: absolute; top: 120px; left: 430px;}
+    .apply {color:white; background-color: #006EB7; position: absolute; top: 120px; right:270px; border-radius: 5px; padding: 5px 10px;}
+    .request-more-info {color: #006EB7; position: absolute; top: 120px; right: 80px;}}
+
+nav{
+    background-color: #f8f8f8;
+     a{font-size: 20px;}
+    .Apply1 {color: black; position: absolute; top: 210px; left: 100px;}
+    .Explore1 {color: black; position: absolute; top: 210px; left: 180px;}
+    .Admissions1 {color: black; position: absolute; top: 210px; left: 260px;}
+    .Costs1 {color: black; position: absolute; top: 210px; left: 340px;}
+    .Scholarships1 {color: black; position: absolute; top: 210px; left: 420px;}
+    .Visit1 {color: black; position: absolute;top: 210px; left: 500px;}
+    icon{
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        }
+    }
